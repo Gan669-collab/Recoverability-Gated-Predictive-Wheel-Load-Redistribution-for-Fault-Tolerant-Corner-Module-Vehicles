@@ -1,0 +1,6 @@
+controller,sine_attempts,sine_valid,sine_mean_peak_abs_sideslip_deg,sine_valid_with_peak_le_6deg,split_friction_attempts,split_friction_mean_peak_lane_deviation_m,split_friction_mean_deceleration_m_per_s2
+P-ASR,20,18,5.36,18,20,0.312,4.39
+R-ASR,20,19,6.0,8,20,0.423,4.25
+J-MPC,20,19,5.27,19,20,0.285,4.51
+Torque-FTC,20,20,6.66,1,20,0.641,4.07
+RT-FTC,20,20,5.73,16,20,0.395,4.3

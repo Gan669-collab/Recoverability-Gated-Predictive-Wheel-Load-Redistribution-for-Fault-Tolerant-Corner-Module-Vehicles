@@ -1,0 +1,5 @@
+estimate_case,actual_retained_effectiveness,postfault_estimate_bias,change_delay_ms,attempts,recovered
+nominal,0.3,0,0,50,48
+negative_bias,0.3,-0.15,0,50,36
+positive_bias,0.3,0.15,0,50,31
+delay,0.3,0,100,50,38

@@ -1,0 +1,5 @@
+controller,p50_ms,p95_ms,p99_ms,maximum_ms,duration_over_10ms_n,duration_over_10ms_pct,verified_fallback_n,verified_fallback_pct,unresolved_n,unresolved_pct
+P-ASR,6.55,9.5,12.06,20.93,1242,2.28,2073,3.8,1359,2.49
+R-ASR,3.59,5.59,8.7,17.04,229,0.42,751,1.37,290,0.53
+J-MPC,7.8,9.93,13.07,27.97,1824,3.35,2876,5.28,1980,3.63
+P-ASR (frozen loads),6.24,8.92,11.35,20.01,939,1.71,1852,3.37,1032,1.88

@@ -1,0 +1,39 @@
+component,parameter,value,unit,scope
+double lane change,controller update interval,10,ms,all controllers
+double lane change,record duration,11,s,up to 1100 scheduled updates per attempt
+double lane change,attempts per controller and work factor,50,seeds,matched across comparisons
+double lane change,reference speed,12.5,m/s,entry to first lateral transition
+double lane change,road friction,0.40,coefficient,uniform
+double lane change,front-left fault onset,0.50,s,relative to first lateral transition
+double lane change,front-left retained motor effectiveness,0.30,fraction,postfault nominal case
+plant,nominal suspension time constant,15.9,ms,nominal closed-loop plant and predictor
+plant,nominal motor time constant,50,ms,all motors
+driver,preview time,0.8,s,double lane change
+driver,lateral error gain,0.15,rad/m,double lane change
+driver,heading error gain,0.55,rad/rad,double lane change
+driver,front steering angle magnitude limit,0.44,rad,double lane change
+driver,front steering slew magnitude limit,0.70,rad/s,double lane change
+P-ASR,prediction horizon,15,updates,five free moves followed by a hold
+P-ASR,free moves,5,updates,10 ms per move
+P-ASR,uncertainty scenarios per update,5,scenarios,nominal plus four friction and effectiveness combinations
+P-ASR,friction perturbation magnitude,10,percent,relative to estimate
+P-ASR,motor-effectiveness perturbation magnitude,10,percent,relative to estimate and clipped to the unit interval
+P-ASR,maximum predicted tire utilization,0.95,fraction,scoring and allocation
+P-ASR,minimum predicted wheel load,0.05,static wheel load,scoring and allocation
+P-ASR,upper reserve threshold,1.12,dimensionless,supervisor
+P-ASR,lower reserve threshold,1.08,dimensionless,supervisor
+P-ASR,consecutive valid proposals for mode transition,3,updates,supervisor
+P-ASR,load deviation weight,1e-8,1/N^2,Equation 12
+P-ASR,force increment weight,2e-9,1/N^2,Equation 12
+work penalty,work normalization,6,kJ,work factor divided by this value
+work penalty,suspension-work prediction horizon,150,ms,common to P-ASR and both work-sweep benchmarks
+work penalty,swept factors,0.175 / 0.35 / 0.70,dimensionless,P-ASR and R-ASR and J-MPC
+work penalty,frozen-load comparison factor,0.35,dimensionless,P-ASR and frozen-load comparator
+recovery,peak absolute time-indexed lateral error limit,0.50,m,double lane change
+recovery,peak absolute sideslip limit,6,deg,double lane change
+recovery,maximum tire utilization,1,fraction,double lane change
+recovery,minimum wheel load,0.05,static wheel load,double lane change
+recovery,absolute suspension travel limit,80,mm,double lane change
+recovery,consecutive unresolved updates to termination,3,updates,double lane change
+secondary maneuvers,matched attempts per controller,20,seeds,each maneuver
+secondary maneuvers,record duration,8,s,each maneuver

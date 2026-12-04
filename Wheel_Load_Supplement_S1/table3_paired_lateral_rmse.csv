@@ -1,0 +1,7 @@
+reference,comparator,joint_valid,metric,mean_difference_m,ci95_lower_m,ci95_upper_m
+P-ASR,R-ASR,47,spatial,0.0116,0.0106,0.0127
+P-ASR,R-ASR,47,time_indexed,0.0388,0.0353,0.0424
+P-ASR,J-MPC,44,spatial,-0.0048,-0.006,-0.0036
+P-ASR,J-MPC,44,time_indexed,-0.0108,-0.0151,-0.0066
+P-ASR,P-ASR (frozen loads),48,spatial,0.0073,0.006,0.0085
+P-ASR,P-ASR (frozen loads),48,time_indexed,0.0216,0.0174,0.0259
